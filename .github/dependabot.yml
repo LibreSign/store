@@ -23,6 +23,6 @@ updates:
     patterns: ["*"]
     multi-ecosystem-group: all-dependencies
     ignore:
-      # PHP 8.6 is held until the framework in use supports it.
+      # Laravel 10 supports PHP up to 8.3.
       - dependency-name: php
-        versions: [">=8.6"]
+        versions: [">=8.4"]
