@@ -22,3 +22,7 @@ updates:
       - /php
     patterns: ["*"]
     multi-ecosystem-group: all-dependencies
+    ignore:
+      # Laravel 10 supports PHP up to 8.3.
+      - dependency-name: php
+        versions: [">=8.4"]
