@@ -22,3 +22,7 @@ updates:
       - /php
     patterns: ["*"]
     multi-ecosystem-group: all-dependencies
+    ignore:
+      # PHP 8.6 is held until the framework in use supports it.
+      - dependency-name: php
+        versions: [">=8.6"]

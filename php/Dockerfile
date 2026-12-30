@@ -1,4 +1,4 @@
-FROM php:8.6-fpm
+FROM php:8.5-fpm
 
 RUN useradd -ms /bin/bash appuser
 
