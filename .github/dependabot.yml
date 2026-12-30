@@ -1,0 +1,24 @@
+version: 2
+
+multi-ecosystem-groups:
+  all-dependencies:
+    schedule:
+      interval: daily
+
+updates:
+  - package-ecosystem: composer
+    directory: /volumes/libresign-e-commerce
+    patterns: ["*"]
+    multi-ecosystem-group: all-dependencies
+
+  - package-ecosystem: npm
+    directory: /volumes/libresign-e-commerce
+    patterns: ["*"]
+    multi-ecosystem-group: all-dependencies
+
+  - package-ecosystem: docker
+    directories:
+      - /nginx
+      - /php
+    patterns: ["*"]
+    multi-ecosystem-group: all-dependencies
